@@ -1,0 +1,6 @@
+{
+  "name": "LibraFlow Library Management System",
+  "description": "Library Management System for managing books, students, circulation, and transaction history with Automated Functional Testing support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
